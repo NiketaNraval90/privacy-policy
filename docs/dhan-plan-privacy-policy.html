@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DhanPlan — Privacy &amp; Data Policy</title>
+  <meta name="description" content="Official Privacy Policy, Data Safety disclosures, and Account Deletion instructions for DhanPlan (com.niketan.dhanplan.app)." />
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --primary: #1b4d3e;
+      --primary-soft: #e6f0ec;
+      --text: #1c2421;
+      --muted: #54625d;
+      --border: #e2e6e3;
+      --accent: #c05621;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111614;
+        --surface: #1a211e;
+        --primary: #7ec8a7;
+        --primary-soft: #1c3329;
+        --text: #eef2f0;
+        --muted: #a6b5af;
+        --border: #2a3531;
+        --accent: #f09567;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .meta {
+      margin-top: 14px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .callout {
+      background-color: var(--primary-soft);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+
+    section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+      color: var(--primary);
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .deletion-box {
+      border-color: var(--accent);
+    }
+
+    .deletion-box h2 {
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Privacy &amp; Data Policy</span>
+      <h1>DhanPlan</h1>
+      <p class="subtitle">Personal CFO &amp; Business Books — Privacy Policy, Data Safety &amp; Account Deletion</p>
+      <p class="meta">
+        <strong>Package Name:</strong> com.niketan.dhanplan.app &nbsp;&middot;&nbsp;
+        <strong>Effective Date:</strong> December 2026 &nbsp;&middot;&nbsp;
+        <strong>Policy Version:</strong> 1.0
+      </p>
+    </header>
+
+    <div class="callout">
+      <strong>Privacy-First Commitment:</strong> Your financial books belong exclusively to you.
+      DhanPlan never connects to your bank automatically, never asks for netbanking passwords, UPI PINs,
+      card CVVs, or OTPs, never reads your SMS or contacts, never displays third-party ads, and never sells your data.
+    </div>
+
+    <section id="data-collected">
+      <h2>1. Data We Collect</h2>
+      <p>DhanPlan collects only the minimum information required to authenticate your account and sync your financial ledger:</p>
+      <ul>
+        <li><strong>Google Account Identity:</strong> Display name, email address, and unique Firebase User ID (UID) provided when you sign in with Google.</li>
+        <li><strong>User-Entered Financial Records:</strong> Accounts, double-entry transactions, categories, monthly budgets, financial goals, loans, personal receivables/payables, recurring payment rules, and Business Books entries (customers/suppliers, inventory items, purchase/sales vouchers, and GST figures) that you explicitly record in the app.</li>
+        <li><strong>App Preferences:</strong> Financial year start month, date display format, local due-date reminder preferences, and on-device appearance theme (System/Light/Dark).</li>
+      </ul>
+    </section>
+
+    <section id="storage-security">
+      <h2>2. Storage, Encryption &amp; Zero-Trust Security</h2>
+      <ul>
+        <li><strong>Private Cloud Isolation:</strong> Signed-in financial records are stored in Google Cloud Firestore strictly under your private user path (<code>/users/{yourUid}/...</code>) with offline local caching enabled so the app works even without internet access.</li>
+        <li><strong>Encryption:</strong> All data is encrypted in transit using HTTPS/TLS (cleartext HTTP is disabled) and encrypted at rest on Google Cloud infrastructure.</li>
+        <li><strong>Server-Side Access Controls:</strong> Strict Firestore Security Rules enforce owner-only access on every read and write, block cross-user access, enforce double-entry accounting integrity (balanced debits and credits), and protect posted journals and audit logs from unauthorized tampering.</li>
+        <li><strong>Device-Level Protections:</strong> Android cloud backups and device transfers of financial caches are disabled, release builds block screenshots and Recent Apps previews of sensitive balances, lock-screen reminder notifications hide rupee amounts and party names, and signing out wipes local cached ledger data and reminders from the device.</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>3. Device Permissions</h2>
+      <ul>
+        <li><strong>Internet &amp; Network State:</strong> Used strictly to authenticate with Google Sign-In and sync your private ledger with Cloud Firestore.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional):</strong> Requested only if you enable local Due-Date Reminders in Settings. Used exclusively for on-device alerts about upcoming EMIs, recurring bills, and overdue invoices.</li>
+        <li><strong>CSV Import &amp; Export (Zero-Permission Storage Access Framework):</strong> Uses Android's built-in system file picker so you choose where to save or select CSV files without granting broad storage permissions.</li>
+        <li><strong>No Sensitive Device Access:</strong> DhanPlan does not request SMS, contacts, call logs, camera, microphone, or location permissions.</li>
+      </ul>
+    </section>
+
+    <section id="third-party">
+      <h2>4. Third-Party Sharing &amp; Advertising</h2>
+      <p>
+        DhanPlan does <strong>not</strong> sell, rent, or share your personal or business financial data with advertisers,
+        data brokers, analytics networks, or credit bureaus. The app contains no third-party advertising SDKs.
+        Data is processed solely by Google Firebase Authentication and Google Cloud Firestore to provide secure sign-in and private cloud sync.
+      </p>
+    </section>
+
+    <section id="portability-retention">
+      <h2>5. Data Portability &amp; Retention</h2>
+      <ul>
+        <li><strong>Export Anytime:</strong> You can export your complete ledger, financial summary, budgets, goals, loans, business vouchers, party khata, and stock valuation at any time as standard RFC-4180 CSV files from <em>Reports</em> or <em>Settings</em>.</li>
+        <li><strong>Retention:</strong> Your cloud records remain in your private account for as long as you maintain it. Posted entries are preserved as an immutable audit trail (errors are corrected via offsetting reversal entries).</li>
+      </ul>
+    </section>
+
+    <section id="account-deletion" class="deletion-box">
+      <h2>6. Account &amp; Data Deletion</h2>
+      <p>You can remove your data from your device or request permanent cloud account deletion at any time:</p>
+      <ul>
+        <li><strong>Clear On-Device Data Immediately:</strong> Open <em>DhanPlan &rarr; Settings &rarr; Sign Out</em>. Signing out immediately cancels local reminders and wipes the on-device offline Firestore cache and cached reminder data.</li>
+        <li><strong>Request Permanent Cloud Account &amp; Data Deletion:</strong> Send an email from your registered Google account email address to <a href="mailto:niketanravalw@gmail.com?subject=DhanPlan%20Account%20Deletion%20Request">niketanravalw@gmail.com</a> with the subject line <strong>"DhanPlan Account Deletion Request"</strong>.</li>
+        <li><strong>What Gets Deleted:</strong> Upon verification, your Firebase Authentication profile and all associated Cloud Firestore records (profile, accounts, transactions, categories, budgets, goals, loans, debts, recurring rules, parties, inventory items, business vouchers, and audit logs) are permanently deleted within <strong>7 business days</strong>.</li>
+        <li><strong>Retention After Deletion:</strong> No personal or financial ledger copies are retained after deletion is completed. We recommend exporting a CSV backup before submitting a deletion request.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>7. Children's Privacy</h2>
+      <p>
+        DhanPlan is a personal finance and business bookkeeping application intended for users aged 18 and older.
+        We do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>8. Contact &amp; Policy Updates</h2>
+      <p>
+        We may update this Privacy &amp; Data Policy when new features or legal requirements are introduced.
+        The latest version is always available inside the app under <em>Settings &rarr; Privacy &amp; Data Policy</em> and on this page.
+      </p>
+      <p>
+        For privacy questions, security disclosures, or data deletion requests, contact:<br />
+        <strong>Support Email:</strong> <a href="mailto:niketanravalw@gmail.com">niketanravalw@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 DhanPlan. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
